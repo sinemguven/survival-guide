@@ -36,7 +36,7 @@ English · Türkçe · العربية · Español · Português · Русски�
 - PWA install prompt (Add to Home Screen)
 - iOS apple-mobile-web-app support
 - GitHub Actions CI/CD
-- ⭐ Star & 💬 Suggest links in footer
+-  Star &  Suggest links in footer
 
 ## Privacy
 
